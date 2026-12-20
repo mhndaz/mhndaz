@@ -17,6 +17,10 @@ My experience in system administration and computer science led me to focus on c
 
 
 
+| Email Detection, Python          | <a href="[https://github.com/mhndaz/Phishing-Email-Detection-and-Threat-Analysis-Using-Python)">Phishing Email Detection and Threat Analysis Using Python</a>|
+
+
+
 
 
 ###  Tools & Technologies
