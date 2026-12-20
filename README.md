@@ -63,6 +63,6 @@ My experience in system administration and computer science led me to focus on c
 - Wazuh-Based SIEM Infrastructure with Agent-Based Log Collection and Analysis.
 - Malware Analysis Reverse Engineering.
 - SharePoint to Azure File Share Migration.
-- Automating Phishing Email Detection, Reporting and Remediation(Coming Soon)
+- Automating Phishing Email Detection.
 - SOC Automation Project(Coming Soon)
 
